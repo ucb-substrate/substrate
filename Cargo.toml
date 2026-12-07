@@ -37,7 +37,7 @@ substrate = { path = "substrate" }
 
 # External crates
 anyhow = "1"
-approx = "0.5"
+approx = "0.7"
 arcstr = "1"
 array_map = "0.4"
 bitvec = "1"
